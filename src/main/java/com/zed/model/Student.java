@@ -1,9 +1,9 @@
 package com.zed.model;
 
 public class Student {
-    String fullname;
-    int age;
-    String course;
+    public String fullname;
+    public int age;
+    public String course;
 
     public Student(String fullname, int age, String course) {
         this.fullname = fullname;
